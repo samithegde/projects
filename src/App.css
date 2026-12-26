@@ -137,16 +137,6 @@
 .hello-link span { display: inline-block; margin-left: 5px; color: #ff5d37; transition: transform .2s; }
 .hello-link:hover span { transform: translate(3px, -3px); }
 
-.intro {
-  min-height: 430px;
-  display: grid;
-  grid-template-columns: 1.12fr .88fr;
-  align-items: center;
-  position: relative;
-  padding: 30px 0 48px;
-}
-
-.intro-copy { position: relative; z-index: 2; }
 .eyebrow {
   margin: 0 0 17px;
   color: #77766f;
@@ -155,116 +145,6 @@
   font-weight: 800;
   letter-spacing: .18em;
 }
-.eyebrow-dot {
-  width: 8px;
-  height: 8px;
-  display: inline-block;
-  margin-right: 8px;
-  border-radius: 50%;
-  background: #ff6b45;
-  box-shadow: 0 0 0 5px rgba(255,107,69,.10);
-  vertical-align: 1px;
-}
-
-.intro h1 {
-  margin: 0;
-  max-width: 680px;
-  color: #202124;
-  font: 750 clamp(58px, 7vw, 96px)/.88 var(--sans);
-  letter-spacing: -.085em;
-  animation: fade-up .75s .22s cubic-bezier(.2,.75,.25,1) both;
-}
-.intro h1 em,
-.about-copy h2 em {
-  color: #ff6340;
-  font-family: var(--serif);
-  font-weight: 700;
-}
-
-.intro-description {
-  margin: 25px 0 22px;
-  color: #66665f;
-  font-size: 14px;
-  line-height: 1.65;
-  animation: fade-up .75s .32s ease both;
-}
-
-.jump-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  padding: 11px 15px 11px 17px;
-  color: #fff;
-  border: 1px solid #252529;
-  border-radius: 999px;
-  background: #252529;
-  text-decoration: none;
-  font-size: 11px;
-  font-weight: 760;
-  transition: transform .22s, background .22s;
-  animation: fade-up .75s .42s ease both;
-}
-.jump-link span { display: grid; width: 24px; height: 24px; place-items: center; border-radius: 50%; background: #ff6b45; }
-.jump-link:hover { transform: translateY(-3px); background: #ff6340; border-color: #ff6340; }
-.jump-link:hover span { background: #252529; }
-
-.intro-collage {
-  height: 330px;
-  display: grid;
-  place-items: center;
-  position: relative;
-  margin-right: -10px;
-  animation: fade-in 1s .35s ease both;
-}
-
-.note-card {
-  z-index: 2;
-  width: min(350px, 82%);
-  min-height: 205px;
-  padding: 20px 22px;
-  position: relative;
-  transform: rotate(3deg);
-  border: 1px solid #dedbd2;
-  border-radius: 4px;
-  color: #252529;
-  background: #fff;
-  box-shadow: 0 22px 45px rgba(42,39,32,.13);
-  animation: card-breathe 5s ease-in-out infinite;
-}
-.note-card::before {
-  content: "";
-  width: 4px;
-  height: 4px;
-  position: absolute;
-  right: 18px;
-  bottom: 18px;
-  border-radius: 50%;
-  background: #ff6b45;
-  box-shadow: 8px 0 #b9b8b1, 16px 0 #deddd6;
-}
-.note-head { display: flex; justify-content: space-between; color: #8a8982; font-size: 8px; font-weight: 800; letter-spacing: .12em; }
-.note-card p { margin: 30px 0 14px; font: 750 38px/.88 var(--sans); letter-spacing: -.065em; }
-.note-card p em { color: #ff6340; }
-.note-scribble { color: #77766f; font: italic 11px/1.2 var(--serif); }
-
-.tape {
-  z-index: 3;
-  width: 76px;
-  height: 20px;
-  position: absolute;
-  background: rgba(255,107,69,.72);
-  backdrop-filter: blur(3px);
-}
-.tape-one { top: 44px; right: 22%; transform: rotate(-8deg); }
-.collage-star { position: absolute; color: #ff6340; }
-.star-left { top: 48px; left: 8%; font-size: 29px; animation: spin 12s linear infinite; }
-.star-right { right: 6%; bottom: 42px; color: #252529; font-size: 26px; animation: float 4s ease-in-out infinite; }
-.orbit { position: absolute; border: 1px solid #aaa79e; border-radius: 50%; }
-.orbit-one { width: 52px; height: 14px; top: 75px; left: 13%; transform: rotate(28deg); }
-.orbit-two { width: 17px; height: 17px; right: 11%; top: 91px; border-color: #ff6340; }
-.handwritten { position: absolute; right: 2px; bottom: 30px; color: #77766f; font: italic 12px/1.15 var(--serif); transform: rotate(-7deg); }
-.handwritten span { color: #ff6340; font-size: 20px; }
-
 .projects-section {
   padding: 28px 0 84px;
   border-top: 1px solid #d8d4ca;
@@ -378,50 +258,6 @@
 .board-row strong { grid-column: 2; margin-top: 3px; color: #a9c19e; font-size: 6px; letter-spacing: .12em; }
 .ticket-stub { position: absolute; right: 13px; bottom: 12px; padding: 6px 8px; color: #55544d; background: #fffdf5; border-radius: 3px; transform: rotate(4deg); font: italic 9px/1 var(--serif); }
 
-.about-strip {
-  min-height: 210px;
-  display: grid;
-  grid-template-columns: 118px 1fr auto;
-  align-items: center;
-  gap: 24px;
-  border-top: 1px solid #d8d4ca;
-  border-bottom: 1px solid #d8d4ca;
-}
-.about-stamp {
-  width: 100px;
-  height: 100px;
-  display: grid;
-  place-content: center;
-  border: 1px solid #252529;
-  border-radius: 50%;
-  color: #252529;
-  text-align: center;
-  transform: rotate(-8deg);
-  font-size: 9px;
-  font-weight: 800;
-  line-height: 1.35;
-  letter-spacing: .12em;
-  transition: transform .35s, background .35s;
-}
-.about-stamp span { color: #ff6340; }
-.about-stamp:hover { transform: rotate(8deg); background: #fff; }
-.about-copy .eyebrow { margin-bottom: 8px; }
-.about-copy h2 { margin: 0 0 9px; color: #252529; font: 750 34px/1 var(--sans); letter-spacing: -.055em; }
-.about-copy > p:last-child { max-width: 540px; color: #686760; font-size: 12px; line-height: 1.65; }
-.email-button {
-  align-self: center;
-  padding: 12px 16px;
-  border: 1px solid #252529;
-  border-radius: 999px;
-  color: #252529;
-  text-decoration: none;
-  font-size: 11px;
-  font-weight: 760;
-  transition: color .22s, background .22s, transform .22s;
-}
-.email-button span { margin-left: 10px; color: #ff6340; }
-.email-button:hover { color: #fff; background: #252529; transform: translateY(-3px); }
-
 .site-footer {
   min-height: 68px;
   display: flex;
@@ -447,12 +283,9 @@
 @media (max-width: 900px) {
   .browser-window { width: 100%; margin: 0; border-radius: 0; }
   .paper-page { padding-inline: clamp(24px, 5vw, 55px); }
-  .intro { min-height: 390px; grid-template-columns: 1fr .78fr; }
   .project-grid { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 28px 18px; }
   .project-card:nth-child(even) { margin-top: 0; }
   .project-art { height: 210px; }
-  .about-strip { grid-template-columns: 88px 1fr auto; }
-  .about-stamp { width: 76px; height: 76px; font-size: 7px; }
 }
 
 @media (max-width: 620px) {
@@ -470,15 +303,6 @@
   .nav-pill { min-width: 0; padding: 7px 8px; font-size: 9px; }
   .nav-pill:nth-child(2) span { display: none; }
   .hello-link { display: none; }
-  .intro { display: block; min-height: 0; padding: 50px 0 44px; }
-  .intro h1 { font-size: clamp(52px, 14vw, 72px); }
-  .intro-description { margin: 20px 0; font-size: 12px; }
-  .desktop-break { display: none; }
-  .intro-collage { height: 250px; margin: 12px -12px 0; }
-  .note-card { width: min(310px,82%); min-height: 170px; padding: 16px 18px; }
-  .note-card p { margin: 24px 0 10px; font-size: 32px; }
-  .tape-one { top: 25px; }
-  .handwritten { bottom: 18px; }
   .projects-section { padding: 22px 0 52px; }
   .section-heading { margin-bottom: 20px; }
   .section-heading h2 { max-width: 280px; font-size: 31px; }
@@ -489,11 +313,6 @@
   .project-arrow { width: 22px; height: 22px; font-size: 11px; }
   .project-meta { font-size: 8px; }
   .project-meta span:last-child { font-size: 9px; }
-  .about-strip { grid-template-columns: 1fr auto; gap: 10px; padding: 28px 0; }
-  .about-stamp { grid-column: 2; grid-row: 1; width: 64px; height: 64px; }
-  .about-copy { grid-column: 1/-1; grid-row: 2; }
-  .about-copy h2 { font-size: 29px; }
-  .email-button { grid-column: 1; grid-row: 3; justify-self: start; }
   .site-footer { min-height: 74px; flex-wrap: wrap; padding: 12px 0; }
   .site-footer > span:nth-child(2) { order: 3; width: 100%; text-align: center; }
 }

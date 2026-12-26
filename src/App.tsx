@@ -115,7 +115,6 @@ function App() {
           <nav className="site-nav" aria-label="Main navigation">
             <a className="nav-pill active" href="#top">home</a>
             <a className="nav-pill" href="#projects">projects <span>04</span></a>
-            <a className="nav-pill" href="#about">about</a>
           </nav>
           <a className="hello-link" href="mailto:hello@samit.app">say hello <span>↗</span></a>
         </header>
@@ -146,16 +145,6 @@ function App() {
               </a>
             ))}
           </div>
-        </section>
-
-        <section className="about-strip" id="about">
-          <div className="about-stamp">A LITTLE<br />INTERNET<br /><span>PERSON</span></div>
-          <div className="about-copy">
-            <p className="eyebrow">OH, HI THERE</p>
-            <h2>I’m Samit. <em>I make stuff.</em></h2>
-            <p>This is my little patch of the web — a home for experiments, odd ideas, and whatever I’m curious about next.</p>
-          </div>
-          <a className="email-button" href="mailto:hello@samit.app">drop me a line <span>↗</span></a>
         </section>
 
         <footer className="site-footer">
